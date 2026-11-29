@@ -19,7 +19,7 @@ Currently focused on strengthening my programming fundamentals, exploring web de
 
 ### Tech Stack
 
-**Languages:** Python, JavaScript, Java
+**Languages:** Python, JavaScript, Java, C
 
 **Tools:** Git, GitHub, VS Code, Linux
 
