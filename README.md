@@ -1,40 +1,38 @@
 
 # Hi, I'm Ekta Sahu 👋
 
-### Computer Science Engineering Student | Aspiring Software Developer
+**Computer Science Engineering Student | Aspiring Software Developer**
 
-I'm a Computer Science Engineering student passionate about programming, problem-solving, and continuous learning.
+Interested in programming, problem-solving, and building things through code.
 
-Currently focused on strengthening my programming fundamentals, exploring web development, and building practical projects.
+Currently exploring web development while strengthening my programming fundamentals.
 
----
+### A Little About Me
 
-### About Me
-
-- 🎓 Pursuing B.Tech in Computer Science Engineering
-- 🌱 Currently learning JavaScript and exploring web development
-- 💻 Interested in software development and open-source projects
-- 🐧 Linux user who enjoys working in the terminal
-- 📚 Focused on building practical skills through consistent learning and coding
+- 🎓 B.Tech Computer Science Engineering student
+- 💻 Exploring software development and open-source
+- 🐧 Linux enthusiast
+- 🌱 Always learning something new
 
 ### Tech Stack
 
-**Languages:** Python, JavaScript, Java, C
+**Languages:** C · Java · Python · JavaScript
 
-**Tools:** Git, GitHub, VS Code, Linux
+**Frontend:** HTML · CSS
 
-### Current Focus
+**Tools & Environment:** Git · GitHub · VS Code · Linux
 
-- Strengthening programming fundamentals
-- Learning JavaScript and web development
-- Building projects and improving problem-solving skills
+### What I'm Up To
 
-### Connect With Me
+- Learning JavaScript and frontend development
+- Practising programming and problem-solving
+- Working on small projects to apply what I learn
 
-- Email: [mail@ektasahu.com](mailto:mail@ektasahu.com)
-- LinkedIn: [ekta-ssh](https://www.linkedin.com/in/ekta-ssh/)
+### Let's Connect
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/ekta-ssh/)
+- 📧 [Email](mailto:mail@ektasahu.com)
 
 ---
 
-*Learning, building, and improving one step at a time.*
-
+*Learning by building, one project at a time.*
